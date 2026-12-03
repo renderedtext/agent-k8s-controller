@@ -84,3 +84,8 @@ stringData:
 An agent pod that cannot be scheduled stays pending until `JOB_START_TIMEOUT`, when the controller logs why it did not start, deletes it, and creates it again on a later poll. While pending, it holds one of the `MAX_PARALLEL_JOBS` slots, which all agent types share, and the controller stops polling for jobs of any agent type while every slot is taken.
 
 Avoid a toleration without a `key`: it tolerates every taint, including the ones Kubernetes uses to evict pods from failed nodes, so an agent pod on a failed node keeps its slot until its one-day deadline.
+
+## License
+
+The Semaphore agent controller for Kubernetes is licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE)
+for the full text.
